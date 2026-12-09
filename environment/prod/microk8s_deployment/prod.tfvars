@@ -14,5 +14,5 @@ k8s_cluster_nodes = {
     vm_datastore = "ssd_zfs"
     vlan_id_primary = 600
     cpu_cores = 4
-    memory = 4096
+    memory = 8096
  
