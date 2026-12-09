@@ -39,6 +39,18 @@ variable "vlan_id_primary" {
   description = "VLAN ID of the NIC for first primary Network"
 }
 
+variable "cpu_cores" {
+  type        = number
+  description = "The amount of virtual CPU cores per node."
+  default     = 4
+}
+
+variable "memory" {
+  type        = number
+  description = "Amount of memory (in MB) per node."
+  default     = 4096
+}
+
 variable "api_token_id" {
   type        = string
   description = "The Proxmox API token ID."

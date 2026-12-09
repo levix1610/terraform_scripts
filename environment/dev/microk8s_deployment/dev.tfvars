@@ -13,4 +13,6 @@ k8s_cluster_nodes = {
     template_id = 1000 # ubuntu 26.04.1 image
     vm_datastore = "ssd_zfs"
     vlan_id_primary = 500
+    cpu_cores = 4
+    memory = 4096
  

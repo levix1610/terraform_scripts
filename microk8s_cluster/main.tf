@@ -15,10 +15,10 @@ resource "proxmox_virtual_environment_vm" "k8s_cluster_nodes" {
   }
 
   cpu { 
-      cores = 4
+      cores = var.cpu_cores
       type = "host"
   }
-  memory { dedicated = 4096 }
+  memory { dedicated = var.memory }
 
   disk {
     datastore_id = var.vm_datastore
